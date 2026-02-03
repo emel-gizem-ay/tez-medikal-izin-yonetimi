@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Sayfa - Tez Medikal İzin Yönetim Sistemi</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">TM</div>
+                <div class="sidebar-brand">
+                    <h2>Tez Medikal</h2>
+                    <span>İzin Yönetimi</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">Ana Menü</div>
+                <a href="employee-dashboard.html" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Ana Sayfa</span>
+                </a>
+                <a href="leave-request-form.html" class="nav-item">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Yeni İzin Talebi</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-list-alt"></i>
+                    <span>İzin Taleplerim</span>
+                    <span class="nav-badge">2</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>İzin Bakiyem</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-history"></i>
+                    <span>İzin Geçmişi</span>
+                </a>
+
+                <div class="nav-section">Hesap</div>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-user"></i>
+                    <span>Profilim</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-bell"></i>
+                    <span>Bildirimler</span>
+                    <span class="nav-badge">3</span>
+                </a>
+                <a href="login.html" class="nav-item">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Çıkış Yap</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <button class="header-icon" onclick="toggleSidebar()" style="display:none;">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <div>
+                        <h1>Ana Sayfa</h1>
+                        <div class="breadcrumb">
+                            <span>Hoş geldiniz, Ahmet Yılmaz</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="header-icon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+                    <div class="user-menu">
+                        <div class="user-avatar">AY</div>
+                        <div class="user-info">
+                            <div class="user-name">Ahmet Yılmaz</div>
+                            <div class="user-role">Personel</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="page-content">
+                <!-- Welcome Banner -->
+                <div class="welcome-banner">
+                    <div>
+                        <h2>Hoş Geldiniz, Ahmet!</h2>
+                        <p>İzin taleplerinizi buradan kolayca yönetebilirsiniz.</p>
+                    </div>
+                    <a href="leave-request-form.html" class="btn">
+                        <i class="fas fa-plus"></i> Yeni İzin Talebi
+                    </a>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>20</h3>
+                            <p>Hak Edilen İzin</p>
+                            <small>2026 Yılı</small>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>8</h3>
+                            <p>Kullanılan İzin</p>
+                            <small>Bu yıl</small>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon cyan">
+                            <i class="fas fa-hourglass-half"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>12</h3>
+                            <p>Kalan İzin</p>
+                            <small>Kullanılabilir</small>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>2</h3>
+                            <p>Bekleyen Talep</p>
+                            <small>Onay bekleniyor</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <h3 class="mb-20" style="font-size:16px;font-weight:600;">Hızlı İşlemler</h3>
+                <div class="quick-actions">
+                    <a href="leave-request-form.html" class="quick-action">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Yeni İzin Talebi</span>
+                    </a>
+                    <a href="#" class="quick-action">
+                        <i class="fas fa-list-alt"></i>
+                        <span>Taleplerim</span>
+                    </a>
+                    <a href="#" class="quick-action">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>Bakiye Görüntüle</span>
+                    </a>
+                    <a href="#" class="quick-action">
+                        <i class="fas fa-file-upload"></i>
+                        <span>Evrak Yükle</span>
+                    </a>
+                </div>
+
+                <!-- Content Grid -->
+                <div style="display:grid;grid-template-columns:2fr 1fr;gap:20px;">
+                    <!-- Son Talepler -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">
+                                <i class="fas fa-clock"></i>
+                                Son İzin Taleplerim
+                            </h3>
+                            <a href="#" class="btn btn-secondary btn-sm">Tümünü Gör</a>
+                        </div>
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Talep No</th>
+                                        <th>İzin Türü</th>
+                                        <th>Tarih</th>
+                                        <th>Gün</th>
+                                        <th>Durum</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>#IZN-2026-0045</strong></td>
+                                        <td>Yıllık İzin</td>
+                                        <td>10.02 - 12.02.2026</td>
+                                        <td>3</td>
+                                        <td><span class="badge badge-pending">Onay Bekliyor</span></td>
+                                        <td><button class="btn btn-icon btn-secondary btn-sm"><i class="fas fa-eye"></i></button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>#IZN-2026-0044</strong></td>
+                                        <td>Yıllık İzin</td>
+                                        <td>25.01 - 27.01.2026</td>
+                                        <td>3</td>
+                                        <td><span class="badge badge-approved">Onaylandı</span></td>
+                                        <td><button class="btn btn-icon btn-primary btn-sm"><i class="fas fa-file-pdf"></i></button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>#IZN-2026-0038</strong></td>
+                                        <td>Hastalık İzni</td>
+                                        <td>20.01.2026</td>
+                                        <td>1</td>
+                                        <td><span class="badge badge-waiting">Evrak Bekleniyor</span></td>
+                                        <td><button class="btn btn-icon btn-warning btn-sm"><i class="fas fa-upload"></i></button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>#IZN-2026-0032</strong></td>
+                                        <td>Yıllık İzin</td>
+                                        <td>15.01 - 17.01.2026</td>
+                                        <td>3</td>
+                                        <td><span class="badge badge-completed">Tamamlandı</span></td>
+                                        <td><button class="btn btn-icon btn-secondary btn-sm"><i class="fas fa-eye"></i></button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>#IZN-2026-0028</strong></td>
+                                        <td>Yıllık İzin</td>
+                                        <td>10.01 - 12.01.2026</td>
+                                        <td>3</td>
+                                        <td><span class="badge badge-rejected">Reddedildi</span></td>
+                                        <td><button class="btn btn-icon btn-secondary btn-sm"><i class="fas fa-eye"></i></button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Sağ Panel -->
+                    <div>
+                        <!-- Bekleyen İşlemler -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                    Bekleyen İşlemler
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="alert alert-warning">
+                                    <i class="fas fa-upload"></i>
+                                    <div>
+                                        <strong>Evrak Yüklemeniz Gerekiyor</strong>
+                                        <p style="font-size:13px;margin-top:4px;">20.01.2026 tarihli hastalık izni için istirahat raporu bekleniyor.</p>
+                                        <button class="btn btn-warning btn-sm mt-10">
+                                            <i class="fas fa-upload"></i> Evrak Yükle
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="alert alert-info mb-0">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>İzin Kullanımını Onaylayın</strong>
+                                        <p style="font-size:13px;margin-top:4px;">15-17 Ocak tarihleri arasındaki izninizi kullandığınızı onaylayın.</p>
+                                        <button class="btn btn-primary btn-sm mt-10">
+                                            <i class="fas fa-check"></i> Onayla
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- İzin Hak Ediş Bilgisi -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">
+                                    <i class="fas fa-info-circle"></i>
+                                    İzin Bilgileri
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="info-box">
+                                    <div class="info-row">
+                                        <label>İzin Hak Ediş Tarihi</label>
+                                        <span>15.03.2026</span>
+                                    </div>
+                                    <div class="info-row">
+                                        <label>İşe Başlama Tarihi</label>
+                                        <span>15.03.2022</span>
+                                    </div>
+                                    <div class="info-row">
+                                        <label>Kıdem Yılı</label>
+                                        <span>4 yıl</span>
+                                    </div>
+                                    <div class="info-row">
+                                        <label>Yıllık İzin Hakkı</label>
+                                        <span>20 gün</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

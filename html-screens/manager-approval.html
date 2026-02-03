@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onay Bekleyen Talepler - Tez Medikal İzin Yönetim Sistemi</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">TM</div>
+                <div class="sidebar-brand">
+                    <h2>Tez Medikal</h2>
+                    <span>İzin Yönetimi</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">Yönetici Paneli</div>
+                <a href="manager-approval.html" class="nav-item active">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Onay Bekleyenler</span>
+                    <span class="nav-badge">5</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-history"></i>
+                    <span>Onay Geçmişi</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Ekip Takvimi</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>İstatistikler</span>
+                </a>
+
+                <div class="nav-section">Kendi İzinlerim</div>
+                <a href="employee-dashboard.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Ana Sayfa</span>
+                </a>
+                <a href="leave-request-form.html" class="nav-item">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Yeni İzin Talebi</span>
+                </a>
+
+                <div class="nav-section">Hesap</div>
+                <a href="login.html" class="nav-item">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Çıkış Yap</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <div>
+                        <h1>Onay Bekleyen Talepler</h1>
+                        <div class="breadcrumb">
+                            <span>Yönetici Paneli</span>
+                            <i class="fas fa-chevron-right"></i>
+                            <span>Onay Bekleyenler</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="header-icon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+                    <div class="user-menu">
+                        <div class="user-avatar">MK</div>
+                        <div class="user-info">
+                            <div class="user-name">Dr. Mehmet Kaya</div>
+                            <div class="user-role">OSGB Mesul Müdür</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="page-content">
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>5</h3>
+                            <p>Onay Bekliyor</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>28</h3>
+                            <p>Bu Ay Onaylanan</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon red">
+                            <i class="fas fa-times"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>3</h3>
+                            <p>Bu Ay Reddedilen</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>12</h3>
+                            <p>Ekip Üyesi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Talepler Tablosu -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">
+                            <i class="fas fa-list-alt"></i>
+                            Onay Bekleyen İzin Talepleri
+                        </h3>
+                        <div class="d-flex gap-10">
+                            <select class="form-control" style="width:150px;">
+                                <option>Tüm Türler</option>
+                                <option>Yıllık İzin</option>
+                                <option>Hastalık İzni</option>
+                            </select>
+                            <button class="btn btn-secondary btn-sm">
+                                <i class="fas fa-filter"></i> Filtrele
+                            </button>
+                        </div>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Talep No</th>
+                                    <th>Personel</th>
+                                    <th>İzin Türü</th>
+                                    <th>Tarih Aralığı</th>
+                                    <th>Gün</th>
+                                    <th>Talep Tarihi</th>
+                                    <th>İşlem</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>#IZN-2026-0052</strong></td>
+                                    <td>
+                                        <div class="d-flex align-center gap-10">
+                                            <div class="user-avatar" style="width:32px;height:32px;font-size:12px;">AY</div>
+                                            <div>
+                                                <div style="font-weight:500;">Ahmet Yılmaz</div>
+                                                <div style="font-size:12px;color:var(--gray-500);">İSG Uzmanı</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Yıllık İzin</td>
+                                    <td>10.02 - 12.02.2026</td>
+                                    <td><strong>3</strong></td>
+                                    <td>03.02.2026</td>
+                                    <td>
+                                        <div class="d-flex gap-10">
+                                            <button class="btn btn-success btn-sm" data-modal="approveModal">
+                                                <i class="fas fa-check"></i> Onayla
+                                            </button>
+                                            <button class="btn btn-danger btn-sm" data-modal="rejectModal">
+                                                <i class="fas fa-times"></i> Reddet
+                                            </button>
+                                            <button class="btn btn-icon btn-secondary btn-sm" data-modal="detailModal">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#IZN-2026-0051</strong></td>
+                                    <td>
+                                        <div class="d-flex align-center gap-10">
+                                            <div class="user-avatar" style="width:32px;height:32px;font-size:12px;background:var(--success);">ZD</div>
+                                            <div>
+                                                <div style="font-weight:500;">Zeynep Demir</div>
+                                                <div style="font-size:12px;color:var(--gray-500);">İşyeri Hemşiresi</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Evlilik İzni</td>
+                                    <td>15.02 - 17.02.2026</td>
+                                    <td><strong>3</strong></td>
+                                    <td>02.02.2026</td>
+                                    <td>
+                                        <div class="d-flex gap-10">
+                                            <button class="btn btn-success btn-sm">
+                                                <i class="fas fa-check"></i> Onayla
+                                            </button>
+                                            <button class="btn btn-danger btn-sm">
+                                                <i class="fas fa-times"></i> Reddet
+                                            </button>
+                                            <button class="btn btn-icon btn-secondary btn-sm">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#IZN-2026-0050</strong></td>
+                                    <td>
+                                        <div class="d-flex align-center gap-10">
+                                            <div class="user-avatar" style="width:32px;height:32px;font-size:12px;background:var(--warning);">MO</div>
+                                            <div>
+                                                <div style="font-weight:500;">Mustafa Öz</div>
+                                                <div style="font-size:12px;color:var(--gray-500);">İSG Uzmanı</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Hastalık İzni</td>
+                                    <td>05.02.2026</td>
+                                    <td><strong>1</strong></td>
+                                    <td>01.02.2026</td>
+                                    <td>
+                                        <div class="d-flex gap-10">
+                                            <button class="btn btn-success btn-sm">
+                                                <i class="fas fa-check"></i> Onayla
+                                            </button>
+                                            <button class="btn btn-danger btn-sm">
+                                                <i class="fas fa-times"></i> Reddet
+                                            </button>
+                                            <button class="btn btn-icon btn-secondary btn-sm">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#IZN-2026-0049</strong></td>
+                                    <td>
+                                        <div class="d-flex align-center gap-10">
+                                            <div class="user-avatar" style="width:32px;height:32px;font-size:12px;background:var(--info);">EA</div>
+                                            <div>
+                                                <div style="font-weight:500;">Elif Arslan</div>
+                                                <div style="font-size:12px;color:var(--gray-500);">İşyeri Hekimi</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Yıllık İzin</td>
+                                    <td>20.02 - 25.02.2026</td>
+                                    <td><strong>6</strong></td>
+                                    <td>31.01.2026</td>
+                                    <td>
+                                        <div class="d-flex gap-10">
+                                            <button class="btn btn-success btn-sm">
+                                                <i class="fas fa-check"></i> Onayla
+                                            </button>
+                                            <button class="btn btn-danger btn-sm">
+                                                <i class="fas fa-times"></i> Reddet
+                                            </button>
+                                            <button class="btn btn-icon btn-secondary btn-sm">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#IZN-2026-0048</strong></td>
+                                    <td>
+                                        <div class="d-flex align-center gap-10">
+                                            <div class="user-avatar" style="width:32px;height:32px;font-size:12px;background:var(--danger);">CK</div>
+                                            <div>
+                                                <div style="font-weight:500;">Can Koç</div>
+                                                <div style="font-size:12px;color:var(--gray-500);">İSG Uzmanı</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Babalık İzni</td>
+                                    <td>08.02 - 12.02.2026</td>
+                                    <td><strong>5</strong></td>
+                                    <td>30.01.2026</td>
+                                    <td>
+                                        <div class="d-flex gap-10">
+                                            <button class="btn btn-success btn-sm">
+                                                <i class="fas fa-check"></i> Onayla
+                                            </button>
+                                            <button class="btn btn-danger btn-sm">
+                                                <i class="fas fa-times"></i> Reddet
+                                            </button>
+                                            <button class="btn btn-icon btn-secondary btn-sm">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Detay Modal -->
+    <div class="modal-overlay" id="detailModal">
+        <div class="modal" style="max-width:700px;">
+            <div class="modal-header">
+                <h3>İzin Talebi Detayı - #IZN-2026-0052</h3>
+                <button class="modal-close" data-close-modal>&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-row mb-20">
+                    <div class="info-box">
+                        <h4>Personel Bilgileri</h4>
+                        <div class="info-row">
+                            <label>Ad Soyad</label>
+                            <span>Ahmet Yılmaz</span>
+                        </div>
+                        <div class="info-row">
+                            <label>Sicil No</label>
+                            <span>TM-2024-0142</span>
+                        </div>
+                        <div class="info-row">
+                            <label>Departman</label>
+                            <span>OSGB Hizmetleri</span>
+                        </div>
+                        <div class="info-row">
+                            <label>Unvan</label>
+                            <span>İSG Uzmanı (A Sınıfı)</span>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <h4>İzin Bilgileri</h4>
+                        <div class="info-row">
+                            <label>İzin Türü</label>
+                            <span>Yıllık İzin</span>
+                        </div>
+                        <div class="info-row">
+                            <label>Başlangıç</label>
+                            <span>10.02.2026</span>
+                        </div>
+                        <div class="info-row">
+                            <label>Bitiş</label>
+                            <span>12.02.2026</span>
+                        </div>
+                        <div class="info-row">
+                            <label>Toplam Gün</label>
+                            <span><strong>3 gün</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box mb-20">
+                    <h4>Bakiye Durumu</h4>
+                    <div class="info-row">
+                        <label>Kalan İzin</label>
+                        <span style="color:var(--success);">12 gün</span>
+                    </div>
+                    <div class="info-row">
+                        <label>Bu Talep Sonrası</label>
+                        <span>9 gün</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Yönetici Notu (Opsiyonel)</label>
+                    <textarea class="form-control" placeholder="Onay veya red için not ekleyebilirsiniz..." rows="3"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-close-modal>Kapat</button>
+                <button class="btn btn-warning">
+                    <i class="fas fa-edit"></i> Revize İste
+                </button>
+                <button class="btn btn-danger">
+                    <i class="fas fa-times"></i> Reddet
+                </button>
+                <button class="btn btn-success" data-action="approve">
+                    <i class="fas fa-check"></i> Onayla
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Red Modal -->
+    <div class="modal-overlay" id="rejectModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>İzin Talebini Reddet</h3>
+                <button class="modal-close" data-close-modal>&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="alert alert-warning mb-20">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>Bu işlem geri alınamaz. Personel red sebebini görecektir.</span>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Red Sebebi <span class="required">*</span></label>
+                    <select class="form-control mb-10">
+                        <option value="">-- Sebep seçin --</option>
+                        <option>Yoğun iş yükü</option>
+                        <option>Yetersiz bakiye</option>
+                        <option>Çakışan izin</option>
+                        <option>Eksik evrak</option>
+                        <option>Diğer</option>
+                    </select>
+                    <textarea class="form-control" placeholder="Detaylı açıklama yazın..." rows="3"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-close-modal>İptal</button>
+                <button class="btn btn-danger">
+                    <i class="fas fa-times"></i> Reddet
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

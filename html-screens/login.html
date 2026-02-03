@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş - Tez Medikal İzin Yönetim Sistemi</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="login-page">
+        <div class="login-container">
+            <div class="login-card">
+                <!-- Logo -->
+                <div class="login-logo">
+                    <div class="login-logo-icon">TM</div>
+                    <h1>Tez Medikal</h1>
+                    <p>İzin Yönetim Sistemi</p>
+                </div>
+
+                <!-- Login Form -->
+                <form class="login-form" id="loginForm">
+                    <!-- Rol Seçimi (Demo için) -->
+                    <div class="form-group">
+                        <label>Giriş Yapılacak Rol</label>
+                        <div class="role-selector">
+                            <div class="role-option active" data-role="employee" onclick="selectRole('employee')">
+                                <i class="fas fa-user"></i>
+                                <span>Personel</span>
+                            </div>
+                            <div class="role-option" data-role="manager" onclick="selectRole('manager')">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Yönetici</span>
+                            </div>
+                            <div class="role-option" data-role="hr" onclick="selectRole('hr')">
+                                <i class="fas fa-users-cog"></i>
+                                <span>İK</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Sicil No / E-posta</label>
+                        <input type="text" id="username" class="form-control" placeholder="Sicil numaranız veya e-posta" value="TM-2024-0142">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Şifre</label>
+                        <input type="password" id="password" class="form-control" placeholder="Şifrenizi girin" value="demo123">
+                    </div>
+
+                    <div class="d-flex justify-between align-center mb-20">
+                        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14px;">
+                            <input type="checkbox" checked> Beni hatırla
+                        </label>
+                        <a href="#" style="font-size:14px;">Şifremi unuttum</a>
+                    </div>
+
+                    <button type="submit" class="btn-login">
+                        <i class="fas fa-sign-in-alt"></i> Giriş Yap
+                    </button>
+                </form>
+
+                <div class="login-footer">
+                    <p>Yardım için: <a href="#">destek@tezmedikal.com</a></p>
+                </div>
+            </div>
+
+            <!-- Alt Bilgi -->
+            <div style="text-align:center;margin-top:20px;color:rgba(255,255,255,0.7);font-size:13px;">
+                <p>© 2026 Tez Medikal - Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let selectedRole = 'employee';
+
+        function selectRole(role) {
+            selectedRole = role;
+            document.querySelectorAll('.role-option').forEach(opt => {
+                opt.classList.remove('active');
+            });
+            document.querySelector(`[data-role="${role}"]`).classList.add('active');
+        }
+
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const redirects = {
+                'employee': 'employee-dashboard.html',
+                'manager': 'manager-approval.html',
+                'hr': 'hr-document-review.html'
+            };
+
+            window.location.href = redirects[selectedRole];
+        });
+    </script>
+</body>
+</html>
